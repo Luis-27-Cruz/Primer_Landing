@@ -24,20 +24,33 @@ header {
 .boton-principal {
     background-color: #f59e0b;
     color: white;
-    padding: 10px 22px;
+    padding: 10px 26px;
     border-radius: 50px;
     font-weight: bold;
     transition: 0.3s;
+    font-size: 18px;
+}
+.boton-principal:hover {
+    opacity: 0.85;
 }
 nav ul {
     list-style: none;
     display: flex;
-    gap: 20px;
+    gap: 33px;
+    align-items: center;
+    
    
 }
 nav a {
     text-decoration: none;
     color: inherit;
+    font-size: 18px;
+    display: inline-block;
+    transition: 0.3s;
+}
+nav a:hover {
+    opacity: 0.6;
+    transform: scale(1.08);
 }
 main {
     flex:1;
