@@ -143,4 +143,25 @@ footer ul {
     flex-direction: column;
     gap:5px;
 }
-
+@media (max-width: 768px) {
+    main section:last-child {
+     grid-template-columns: 1fr;
+    }
+    footer {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .hero h2 {
+        font-size: 32px;
+    }
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center ;
+    }
+}
