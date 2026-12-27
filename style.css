@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7f2;
+    color: #222;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+    color: black;
+
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+   
+}
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
